@@ -1,0 +1,21 @@
+{
+  "name": "japan-opendata",
+  "displayName": "Japan Open Data",
+  "version": "0.1.0",
+  "description": "Connect to Japan Open Data Lab's public Municipality Screener MCP (1,741 Japanese municipalities × 50 published statistics), cross-search by 5-digit JIS municipality code and 13-digit NTA corporate number, and enforce official source attribution.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Japan Open Data Lab",
+    "url": "https://jpopendata.jp"
+  },
+  "homepage": "https://jpopendata.jp/screener/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/japan-opendata-lab/japan-opendata-plugin"
+  },
+  "suggestedPrompts": [
+    "人口増減率がプラスで財政力指数1.0以上の自治体を上位10件、一次出典付きで抽出して",
+    "自治体コード13101（千代田区）と27100（大阪市）の主要指標を横並びで比較して",
+    "法人番号から所在地の自治体コードを特定し、その地域の人口・事業所・医療機関数を出典付きで整理して"
+  ]
+}

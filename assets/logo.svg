@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Japan Open Data Lab logo">
+  <defs>
+    <linearGradient id="jodl-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112C4F" />
+      <stop offset="100%" stop-color="#081A33" />
+    </linearGradient>
+    <radialGradient id="jodl-eye" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#CCFBF1" />
+      <stop offset="55%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#0E7C86" />
+    </radialGradient>
+    <linearGradient id="jodl-flask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <clipPath id="jodl-body-clip">
+      <path d="M 128 30
+               C 82 30, 56 64, 56 122
+               C 56 164, 68 190, 90 202
+               L 90 218
+               C 90 225, 114 225, 114 218
+               L 114 208
+               C 123 209, 133 209, 142 208
+               L 142 218
+               C 142 225, 166 225, 166 218
+               L 166 202
+               C 188 190, 200 164, 200 122
+               C 200 64, 174 30, 128 30 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Subtle outer telemetry arcs & data nodes (outside silhouette) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 40 164 A 96 96 0 0 0 82 212" stroke="#0E7C86" stroke-width="4.5" opacity="0.9" />
+    <path d="M 176 210 A 94 94 0 0 0 212 174" stroke="#22D3EE" stroke-width="4.5" opacity="0.9" />
+  </g>
+  <circle cx="36" cy="148" r="4.5" fill="#22D3EE" />
+  <circle cx="44" cy="166" r="3.8" fill="#0E7C86" />
+  <circle cx="56" cy="184" r="3.5" fill="#22D3EE" />
+  <circle cx="218" cy="164" r="3.8" fill="#22D3EE" />
+  <path d="M 68 202 L 71 210 L 79 213 L 71 216 L 68 224 L 65 216 L 57 213 L 65 210 Z" fill="#0E7C86" />
+
+  <!-- Main body fill -->
+  <path
+    d="M 128 30
+       C 82 30, 56 64, 56 122
+       C 56 164, 68 190, 90 202
+       L 90 218
+       C 90 225, 114 225, 114 218
+       L 114 208
+       C 123 209, 133 209, 142 208
+       L 142 218
+       C 142 225, 166 225, 166 218
+       L 166 202
+       C 188 190, 200 164, 200 122
+       C 200 64, 174 30, 128 30 Z"
+    fill="url(#jodl-body)"
+  />
+
+  <!-- Lab coat lapel clipped cleanly inside silhouette -->
+  <g clip-path="url(#jodl-body-clip)">
+    <path d="M 52 110 L 106 130 L 96 146 L 116 154 L 54 134 Z" fill="#F8FAFC" />
+    <path d="M 204 110 L 150 130 L 160 146 L 140 154 L 202 134 Z" fill="#F8FAFC" />
+  </g>
+
+  <!-- Crisp outer outline (reads cleanly on both light and dark themes) -->
+  <path
+    d="M 128 30
+       C 82 30, 56 64, 56 122
+       C 56 164, 68 190, 90 202
+       L 90 218
+       C 90 225, 114 225, 114 218
+       L 114 208
+       C 123 209, 133 209, 142 208
+       L 142 218
+       C 142 225, 166 225, 166 218
+       L 166 202
+       C 188 190, 200 164, 200 122
+       C 200 64, 174 30, 128 30 Z"
+    fill="none"
+    stroke="#38BDF8"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Glowing cyan eyes -->
+  <circle cx="98" cy="89" r="16.5" fill="url(#jodl-eye)" />
+  <circle cx="158" cy="89" r="16.5" fill="url(#jodl-eye)" />
+  <circle cx="92" cy="82" r="4.5" fill="#FFFFFF" opacity="0.95" />
+  <circle cx="152" cy="82" r="4.5" fill="#FFFFFF" opacity="0.95" />
+  <circle cx="104" cy="95" r="2.2" fill="#E0F2FE" opacity="0.85" />
+  <circle cx="164" cy="95" r="2.2" fill="#E0F2FE" opacity="0.85" />
+
+  <!-- Subtle smile -->
+  <path d="M 119 107 Q 128 113 137 107" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" opacity="0.45" />
+
+  <!-- Amber Erlenmeyer flask -->
+  <path
+    d="M 118 124
+       L 138 124
+       L 138 131
+       L 135 131
+       L 135 147
+       L 151 174
+       C 154 179, 151 185, 145 185
+       L 111 185
+       C 105 185, 102 179, 105 174
+       L 121 147
+       L 121 131
+       L 118 131 Z"
+    fill="url(#jodl-flask)"
+    stroke="#FEF3C7"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path d="M 124 150 L 114 173" stroke="#FEF9C3" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+  <rect x="116" y="122" width="24" height="5" rx="2.5" fill="#FDE68A" />
+
+  <!-- Paws holding the flask -->
+  <ellipse cx="102" cy="159" rx="16" ry="10.5" transform="rotate(14 102 159)" fill="#0B1F3A" stroke="#38BDF8" stroke-width="2.2" />
+  <ellipse cx="154" cy="159" rx="16" ry="10.5" transform="rotate(-14 154 159)" fill="#0B1F3A" stroke="#38BDF8" stroke-width="2.2" />
+</svg>
