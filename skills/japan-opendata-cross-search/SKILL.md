@@ -11,7 +11,7 @@ description: >-
 # 自治体コード・法人番号 横断検索スキル
 
 全国 1,741 市区町村 × 50 公表統計指標を提供する公開 MCP サーバー
-（`japan-opendata-municipality-screener` / [municipality-screener](https://github.com/japan-opendata-lab/municipality-screener)）
+（`japan-opendata_municipality-screener` / [municipality-screener](https://github.com/japan-opendata-lab/municipality-screener)）
 を中心に、**自治体コード（5桁）**と**法人番号（13桁）**を共通キーとして日本の公的オープンデータを正確に横断照合するための手順です。
 
 ## 1. キーの正規化ルール（検索前に必ず実施）
@@ -49,7 +49,7 @@ description: >-
 
 ## 2. 公開自治体スクリーナー MCP ツールの使い分け
 
-MCP サーバー `japan-opendata-municipality-screener` は以下の 4 ツール（すべて読み取り専用）を提供します。
+MCP サーバー `japan-opendata_municipality-screener` は以下の 4 ツール（すべて読み取り専用）を提供します。
 
 1. **`list_indicators`**
    - 最初に呼び出して、利用可能な全 50 指標の `id`・日本語ラベル・単位・一次出典・注記・`per_capita_available`（人口1万人あたり換算可否）・最小/最大/中央値を確認します。

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "japan-opendata-municipality-screener": {
+    "municipality-screener": {
       "command": "uvx",
       "args": [
         "--from",
