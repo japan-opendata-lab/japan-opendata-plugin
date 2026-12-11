@@ -1,0 +1,22 @@
+{
+  "name": "japan-opendata-lab",
+  "interface": {
+    "displayName": "Japan Open Data Lab",
+    "shortDescription": "Public Japanese open-data plugins and municipality statistics tools (jpopendata.jp).",
+    "category": "Data"
+  },
+  "plugins": [
+    {
+      "name": "japan-opendata",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Data"
+    }
+  ]
+}

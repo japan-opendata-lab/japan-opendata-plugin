@@ -1,0 +1,25 @@
+{
+  "name": "japan-opendata",
+  "displayName": "Japan Open Data",
+  "version": "0.2.0",
+  "description": "Screen all 1,741 Japanese municipalities across 50 published government statistics via Japan Open Data Lab's public Municipality Screener MCP, cross-search by 5-digit JIS municipality code and 13-digit NTA corporate number, and enforce official source attribution.",
+  "author": {
+    "name": "Japan Open Data Lab",
+    "url": "https://jpopendata.jp"
+  },
+  "homepage": "https://jpopendata.jp/screener/",
+  "repository": "https://github.com/japan-opendata-lab/japan-opendata-plugin",
+  "license": "MIT",
+  "keywords": [
+    "japan",
+    "open-data",
+    "municipality",
+    "statistics",
+    "mcp",
+    "corporate-number"
+  ],
+  "logo": "./assets/logo.svg",
+  "rules": "./.cursor/rules/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
