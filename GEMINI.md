@@ -1,5 +1,7 @@
 # Japan Open Data 出典明記・データ整合性ルール（Gemini CLI コンテキスト）
 
+> **同期正本注記**: 本ファイルは Gemini CLI 向けコンテキストです。Antigravity 側の条件付きルール正本は [`rules/japan-opendata-attribution.md`](rules/japan-opendata-attribution.md) と同期してください。
+
 この拡張を通じて日本の公的オープンデータ（自治体スクリーナー MCP および関連する公的統計・法人番号公表データ等）を引用・集計・提示する際は、以下のルールを常に順守してください。
 
 ## 1. 利用可能な MCP ツール（`municipality-screener`、読み取り専用）

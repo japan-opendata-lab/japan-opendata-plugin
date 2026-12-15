@@ -1,12 +1,8 @@
 {
   "mcpServers": {
     "municipality-screener": {
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/japan-opendata-lab/municipality-screener.git#subdirectory=mcp",
-        "municipality-screener-mcp"
-      ]
+      "type": "http",
+      "url": "https://mcp.jpopendata.jp/mcp"
     }
   }
 }

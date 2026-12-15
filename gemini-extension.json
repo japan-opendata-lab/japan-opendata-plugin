@@ -1,16 +1,11 @@
 {
   "name": "japan-opendata",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Screen all 1,741 Japanese municipalities across 50 published government statistics via Japan Open Data Lab's public Municipality Screener MCP, with 5-digit municipality code and 13-digit corporate number cross-search and mandatory source attribution.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "municipality-screener": {
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/japan-opendata-lab/municipality-screener.git#subdirectory=mcp",
-        "municipality-screener-mcp"
-      ]
+      "httpUrl": "https://mcp.jpopendata.jp/mcp"
     }
   }
 }

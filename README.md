@@ -2,6 +2,8 @@
 
 **Japan Open Data Lab（デタマチ）** が公開している **自治体スクリーナー MCP サーバー**（全国 1,741 市区町村 × 50 公表統計指標・API キー不要）への接続設定、自治体コード（5 桁）× 法人番号（13 桁）の横断検索スキル、および出典明記ルールをまとめた **マルチプラットフォーム対応の公開プラグイン** です。
 
+- リモート MCP エンドポイント（Streamable HTTP・認証不要）: `https://mcp.jpopendata.jp/mcp`
+- リモート MCP ヘルスチェック: https://mcp.jpopendata.jp/health
 - Web UI（自治体スクリーナー）: https://jpopendata.jp/screener/
 - MCP サーバー本体（公開リポジトリ）: https://github.com/japan-opendata-lab/municipality-screener
 - 公開データエンドポイント: `https://jpopendata.jp/screener/screener-data.json`（実行時取得・データ非同梱）
@@ -13,8 +15,8 @@
 1 リポジトリで以下の主要 AI コーディングエージェント／CLI に対応しています。
 
 ### 前提条件
-- MCP サーバーの起動には **[uv](https://docs.astral.sh/uv/) (`uvx`)** と Python 3.10 以上が必要です（初回起動時に公開リポジトリ `japan-opendata-lab/municipality-screener` から MCP パッケージを自動取得します）。
-- `uvx` を使わず既存の Python 環境で動かす場合は、以下を実行したうえで MCP 設定の `command` を `"municipality-screener-mcp"`、`args` を `[]` に変更してください。
+- **追加の環境構築は不要（Python / `uvx` 不要）**：デフォルトで Cloudflare Workers 上のリモート MCP（`https://mcp.jpopendata.jp/mcp`）へ直接接続します。
+- ローカル（stdio）で実行したい場合の任意オプションとして、**[uv](https://docs.astral.sh/uv/) (`uvx`)** または以下の `pip` インストールで `municipality-screener-mcp` を起動する構成も利用できます。
 
 ```bash
 pip install "git+https://github.com/japan-opendata-lab/municipality-screener.git#subdirectory=mcp"
@@ -79,7 +81,7 @@ japan-opendata-plugin/
 │   └── rules/
 │       └── japan-opendata-attribution.mdc          # Cursor 常時適用ルール
 ├── rules/
-│   └── AGENTS.md                                   # Antigravity 常時適用ルール（出典・欠損厳守）
+│   └── japan-opendata-attribution.md               # Antigravity 条件付き適用ルール（出典・欠損厳守）
 ├── skills/
 │   └── japan-opendata-cross-search/
 │       └── SKILL.md                                # 共通スキル（5桁自治体コード×13桁法人番号 横断検索）
